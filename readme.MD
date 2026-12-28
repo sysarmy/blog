@@ -6,7 +6,7 @@ El blog de Sysarmy está hecho con [Go Hugo](https://gohugo.io/).
 
 ## ¿Cómo contribuir?
 
-¡Las contribuciones siempre son bienvenidas! La idea es que, cuanto más contenido afín tengamos en el blog, mayor será el beneficio para la comunidad. El único requisito es que el contenido esté en español.
+¡Las contribuciones siempre son bienvenidas! Buscamos artículos en español que compartan aprendizajes con la comunidad. Antes de mandar tu propuesta, leé la [guía editorial](content/contribuir.md).
 
 La forma más directa y fácil de contribuir es escribiendo tu post en un Documento de Google y [compartiéndolo con la comunidad](#ayuda-de-la-comunidad) para que alguien lo pueda revisar y publicar por vos.
 
@@ -20,9 +20,7 @@ Si querés darle el formato vos, en [este artículo](https://github.com/firstcon
 6. :exclamation: Hacer el commit y push a tu fork/new-post. Este paso es importante, siempre hacer el push a tu fork.
 7. :exclamation: Hacer [pull request](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.es.md#env%C3%ADa-submit-tus-cambios-para-ser-revisados) a `blog/master`.
 8. Algún admin del blog va a revisar el pull request, quizás iterar con comentarios.
-9. Finalmente el pull request se acepta.
-10. Probablemente se hagan ajustes finales.
-11. Se mergea a master y se publica en :sparkles:Internet:sparkles:.
+9. Si la propuesta encaja con la guía editorial, se hacen los ajustes finales y se publica al mergear a `master`.
 
 ## Instalación y configuración de Go Hugo
 

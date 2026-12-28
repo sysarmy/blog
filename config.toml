@@ -26,7 +26,7 @@ MetaDataFormat = "toml"
   defaultTheme = "dark"
 
   # if you set this to 0, only submenu trigger will be visible
-  showMenuItems = 2
+  showMenuItems = 3
 
   # Show reading time in minutes for posts
   showReadingTime = true
@@ -66,6 +66,9 @@ MetaDataFormat = "toml"
       #alt = "Sysarmy"
 
     [languages.en.menu]
+      [[languages.en.menu.main]]
+        name = "Contribuir"
+        pageRef = "/contribuir"
       [[languages.en.menu.main]]
         identifier = "Youtube"
         name = "Youtube"
